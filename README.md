@@ -2,6 +2,8 @@
 
 A Java order-management microservice split into a reusable API module and a Spring application module.
 
+> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -50,13 +52,3 @@ reusing another environment's database settings.
 - [Implementation source](order_service_impl/src/main/java): controllers, services and entities.
 - [Resources](order_service_impl/src/main/resources): application settings and Liquibase changelogs.
 - [API source](order_service_api/src/main/java): reusable contracts.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
