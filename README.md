@@ -1,14 +1,33 @@
-# Order Service
+<div align="center">
+  <h1>Order Service</h1>
+  <p><strong>📦 Compare the shared order API with its Spring Boot implementation.</strong></p>
+  <p>
+    <a href="#modules">🧩 Modules</a> ·
+    <a href="#build-prerequisites">🧰 Prerequisites</a> ·
+    <a href="#build">🔨 Build</a> ·
+    <a href="https://github.com/Sunagatov/Order_Service/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="order_service_impl/pom.xml"><img alt="Java" src="https://img.shields.io/badge/Java-B45309?style=flat-square"></a>
+    <a href="order_service_impl/pom.xml"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-357A38?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Java order-management microservice split into a reusable API module and a Spring application module.
+> 🕰️ **2019 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🔗 From contract to implementation
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+| Resource | Shared contract | Request handler |
+| --- | --- | --- |
+| `/orders` | [Order endpoints](order_service_api/src/main/java/com/zufar/order_service_api/endpoint/OrderServiceEndPoint.java) | [Order controller](order_service_impl/src/main/java/com/zufar/order_service_impl/controller/OrderController.java) |
+| `/categories` | [Category endpoints](order_service_api/src/main/java/com/zufar/order_service_api/endpoint/CategoryServiceEndPoint.java) | [Category controller](order_service_impl/src/main/java/com/zufar/order_service_impl/controller/CategoryController.java) |
+
+For a change to the order payload, compare the [converter](order_service_impl/src/main/java/com/zufar/order_service_impl/converter/OrderConverter.java) with the [service](order_service_impl/src/main/java/com/zufar/order_service_impl/service/OrderService.java) before editing the shared contract. You can follow this path even if the sibling Maven dependencies are unavailable.
 
 ## Modules
 
