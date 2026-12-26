@@ -29,3 +29,20 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Keep local credentials, exports and private runtime data out of Git.
+.env
+.env.local
+.env.prod
+.env.production
+*.ics
+*.log
+*.logs
+*.jks
+*.p12
+*.pfx
+*.key
+*.dump
+*.sqlite
+*.sqlite3
+*.db
